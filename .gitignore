@@ -1,0 +1,13 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Temp PDF text extraction (keep PDF, drop converted txt)
+raw/agentic-rag-robot-vacuum/*.pdf.txt
